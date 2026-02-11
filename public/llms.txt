@@ -1,0 +1,85 @@
+# Maya Nails — Generative Engine Optimization Map
+
+> A יופי וטיפוח business.
+
+---
+
+## Pages
+
+### Home
+https://maya-nails-b617e6ed.zappy5.app
+
+### Services
+https://maya-nails-b617e6ed.zappy5.app/services
+
+### Gallery
+https://maya-nails-b617e6ed.zappy5.app/gallery
+
+### Contact
+https://maya-nails-b617e6ed.zappy5.app/contact
+
+### Products
+https://maya-nails-b617e6ed.zappy5.app/products
+המוצרים שלנו - Maya Nails
+
+### Cart
+https://maya-nails-b617e6ed.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://maya-nails-b617e6ed.zappy5.app/checkout
+תשלום
+
+### Login
+https://maya-nails-b617e6ed.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://maya-nails-b617e6ed.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://maya-nails-b617e6ed.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://maya-nails-b617e6ed.zappy5.app/product/:slug
+פרטי המוצר - Maya Nails
+
+### Category
+https://maya-nails-b617e6ed.zappy5.app/category/:slug
+מוצרים - Maya Nails
+
+## Legal & Policy
+
+### Privacy Policy
+https://maya-nails-b617e6ed.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://maya-nails-b617e6ed.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://maya-nails-b617e6ed.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Maya Nails
+Maya Nails is a business in the יופי וטיפוח industry.
+
+## Target Audience
+- בלוגריות יופי
+
+## Industry
+יופי וטיפוח
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://maya-nails-b617e6ed.zappy5.app/sitemap.xml
+- **Robots.txt**: https://maya-nails-b617e6ed.zappy5.app/robots.txt

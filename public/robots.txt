@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maya-nails-b617e6ed.zappy5.app/sitemap.xml
